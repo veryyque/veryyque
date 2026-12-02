@@ -74,8 +74,8 @@ Hi, I’m Veronika, a CS student at Novosibirsk State University.
     <img src="https://github-stats-extended.vercel.app/api?username=veryyque&amp;theme=light_github&amp;show_icons=true" alt="Veronika’s GitHub activity statistics" height="165">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=veryyque&amp;theme=dark_github&amp;layout=compact&amp;langs_count=5">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=veryyque&amp;theme=light_github&amp;layout=compact&amp;langs_count=5" alt="Most used languages in Veronika’s public GitHub repositories" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=veryyque&amp;theme=dark_github&amp;layout=compact&amp;langs_count=5&amp;exclude_repo=OOP_CPP">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=veryyque&amp;theme=light_github&amp;layout=compact&amp;langs_count=5&amp;exclude_repo=OOP_CPP" alt="Most used languages in Veronika’s public GitHub repositories" height="165">
   </picture>
 </p>
 
