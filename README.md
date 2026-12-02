@@ -10,10 +10,9 @@
 </p>
 
 
-Hi, I’m Veronika, a CS student at Novosibirsk State University. I build iOS apps in Swift with UIKit and SwiftUI, and I enjoy working on API integration, async flows, and app behavior when something goes wrong.
-
-At CFT, I design and run load tests for a banking system, write technical documentation in AsciiDoc, and maintain automatic PDF builds in GitLab CI/CD.
-
+Hi, I’m Veronika, a CS student at Novosibirsk State University. 
+* Currently I work as QA Intern at CFT
+* In my leisure time I am selfmade IOS developer - building IOS apps using Swift
 ## 💻 Tech Stack
 
 ### iOS Development
