@@ -13,44 +13,46 @@
 Hi, I’m Veronika, a CS student at Novosibirsk State University. 
 * Currently I work as QA Intern at CFT
 * In my leisure time I am selfmade IOS developer - building IOS apps using Swift
-## 💻 Tech Stack
+
+<h1 align="center">💻 Tech Stack</h1>
+
+<div align="center">
 
 ### iOS Development
 
-![Swift](https://img.shields.io/badge/Swift-EE482C?style=for-the-badge&logo=swift&logoColor=white)
-![UIKit](https://img.shields.io/badge/UIKit-505CCB?style=for-the-badge&logo=apple&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-1261A0?style=for-the-badge&logo=swift&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-1261A0?style=for-the-badge&logo=xcode&logoColor=white)
-![GCD](https://img.shields.io/badge/GCD-6847B0?style=for-the-badge&logo=apple&logoColor=white)
-![Combine](https://img.shields.io/badge/Combine-A23F76?style=for-the-badge&logo=apple&logoColor=white)
+<img src="https://skillicons.dev/icons?i=swift,apple&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg" width="48" height="48" alt="Xcode" />
 
-### Testing & QA
+`SwiftUI` · `UIKit` · `Combine` · `GCD` · `Swift Concurrency`
 
-![Swift Testing](https://img.shields.io/badge/Swift%20Testing-C0442F?style=for-the-badge&logo=swift&logoColor=white)
-![XCTest](https://img.shields.io/badge/XCTest-1261A0?style=for-the-badge&logo=apple&logoColor=white)
-![Functional Testing](https://img.shields.io/badge/Functional%20Testing-127166?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Regression Testing](https://img.shields.io/badge/Regression%20Testing-127166?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Load Testing](https://img.shields.io/badge/Load%20Testing-9B5119?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Requirements Analysis](https://img.shields.io/badge/Requirements%20Analysis-286C84?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Test Design](https://img.shields.io/badge/Test%20Design-6F4DB4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Test Cases](https://img.shields.io/badge/Test%20Cases-127166?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Bug Reports](https://img.shields.io/badge/Bug%20Reports-A83B55?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
-![Log Analysis](https://img.shields.io/badge/Log%20Analysis-286C84?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODNFMENCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNCA0TDE5IDYiLz48cGF0aCBkPSJNMyAzaDE4djE4SDN6Ii8%2BPC9zdmc%2B)
+### Programming Languages
 
-### Tools, Data & Delivery
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/groovy/groovy-original.svg" width="48" height="48" alt="Groovy" />
 
-![Apache JMeter](https://img.shields.io/badge/Apache%20JMeter-9B244A?style=for-the-badge&logo=apachejmeter&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-9B5119?style=for-the-badge&logo=grafana&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-6340A4?style=for-the-badge&logo=insomnia&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-326F8C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTRDOEZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDQgMTYgNCAxNiAwVjVNNCAxMmMwIDQgMTYgNCAxNiAwIi8%2BPC9zdmc%2B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-735242?style=for-the-badge&logo=dbeaver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-C23E29?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-A84A2B?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-0052CC?style=for-the-badge&logo=confluence&logoColor=white)
-![AsciiDoc](https://img.shields.io/badge/AsciiDoc-96501D?style=for-the-badge&logo=asciidoctor&logoColor=white)
+### QA & Testing
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" width="48" height="48" alt="Apache" />
+<img src="https://skillicons.dev/icons?i=grafana&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" width="48" height="48" alt="Insomnia" />
+
+`JMeter` · `XCTest` · `Swift Testing`
+
+`Functional Testing` · `Regression Testing` · `Load Testing`
+
+`Test Design` · `Test Cases` · `Bug Reports`
+
+### Tools & Databases
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,postgres,linux&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" width="48" height="48" alt="DBeaver" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg" width="48" height="48" alt="Confluence" />
+
+`SQL` · `CI/CD` · `AsciiDoc`
+
+</div>
+
 
 ## Projects & Repositories
 
